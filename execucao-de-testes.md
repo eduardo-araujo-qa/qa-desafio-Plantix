@@ -34,20 +34,20 @@ Registro prático da execução dos 30 cenários de teste elaborados para o apli
 | ID | Módulo | Cenário de Teste | Tipo | Status | ID do Bug | Observações / Evidências |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | **CT-001** | Onboarding e Perfil | Configuração inicial com seleção de culturas válidas | Positivo | ✅ Pass | - | |
-| **CT-002** | Onboarding e Perfil | Tentativa de avançar onboarding sem selecionar culturas | Negativo | ✅ Pass | - | O botão "Proximo" permance desabilitado.|
-| **CT-003** | Onboarding e Perfil | Edição das culturas selecionadas no perfil do usuário | Positivo | ⏳ Not Run | - | |
-| **CT-004** | Onboarding e Perfil | Negação de permissão de localização na configuração | Negativo | ⏳ Not Run | - | |
-| **CT-005** | Diagnóstico por Foto | Diagnóstico via câmera com foto nítida de folha afetada | Positivo | ⏳ Not Run | - | |
-| **CT-006** | Diagnóstico por Foto | Importação de imagem válida da galeria (`.jpg` ou `.png`) | Positivo | ⏳ Not Run | - | |
-| **CT-007** | Diagnóstico por Foto | Tentativa de enviar arquivo com formato não suportado | Negativo | ⏳ Not Run | - | |
-| **CT-008** | Diagnóstico por Foto | Envio de foto totalmente escura, desfocada ou sem planta | Negativo | ⏳ Not Run | - | |
-| **CT-009** | Diagnóstico por Foto | Tentativa de usar câmera com permissão negada no sistema | Negativo | ⏳ Not Run | - | |
-| **CT-010** | Diagnóstico por Foto | Visualização de recomendações de tratamento pós-diagnóstico | Positivo | ⏳ Not Run | - | |
-| **CT-011** | Calculadora Fertilizantes | Cálculo de NPK preenchendo cultura e área válida | Positivo | ⏳ Not Run | - | |
-| **CT-012** | Calculadora Fertilizantes | Cálculo com valor decimal válido no limite mínimo (`0,1 ha`) | Positivo | ⏳ Not Run | - | |
-| **CT-013** | Calculadora Fertilizantes | Tentativa de calcular informando área igual a zero (`0`) | Negativo | ⏳ Not Run | - | |
-| **CT-014** | Calculadora Fertilizantes | Tentativa de inserir valor negativo ou letras no campo área | Negativo | ⏳ Not Run | - | |
-| **CT-015** | Calculadora Fertilizantes | Conversão de unidade de medida de área (Hectare vs Acre) | Positivo | ⏳ Not Run | - | |
+| **CT-002** | Onboarding e Perfil | Tentativa de avançar onboarding sem selecionar culturas | Negativo | ✅ Pass | - | O botão "Próximo" permance desabilitado.|
+| **CT-003** | Onboarding e Perfil | Edição das culturas selecionadas no perfil do usuário | Positivo | ✅ Pass | - | |
+| **CT-004** | Onboarding e Perfil | Negação de permissão de localização na configuração | Negativo | ✅ Pass | - | |
+| **CT-005** | Diagnóstico por Foto | Diagnóstico via câmera com foto nítida de folha afetada | Positivo | ✅ Pass | - | |
+| **CT-006** | Diagnóstico por Foto | Importação de imagem válida da galeria (`.jpg` ou `.png`) | Positivo | ✅ Pass | - | |
+| **CT-007** | Diagnóstico por Foto | Tentativa de enviar arquivo com formato não suportado | Negativo | ✅ Pass | - | |
+| **CT-008** | Diagnóstico por Foto | Envio de foto totalmente escura, desfocada ou sem planta | Negativo | ✅ Pass | - | |
+| **CT-009** | Diagnóstico por Foto | Tentativa de usar câmera com permissão negada no sistema | Negativo | ✅ Pass | - | |
+| **CT-010** | Diagnóstico por Foto | Visualização de recomendações de tratamento pós-diagnóstico | Positivo | ✅ Pass | - | |
+| **CT-011** | Calculadora Fertilizantes | Cálculo de NPK preenchendo cultura e área válida | Positivo | ✅ Pass | - | |
+| **CT-012** | Calculadora Fertilizantes | Cálculo com valor decimal válido no limite mínimo (`0,1 ha`) | Positivo | ✅ Pass | - | |
+| **CT-013** | Calculadora Fertilizantes | Tentativa de calcular informando área igual a zero (`0`) | Negativo | ✅ Pass | - | |
+| **CT-014** | Calculadora Fertilizantes | Tentativa de inserir valor negativo ou letras no campo área | Negativo | ✅ Pass | - | |
+| **CT-015** | Calculadora Fertilizantes | Conversão de unidade de medida de área (Hectare vs Acre) | Positivo | ✅ Pass | - | |
 | **CT-016** | Calculadora Fertilizantes | Tentativa de calcular sem preencher o campo tamanho da área | Negativo | ⏳ Not Run | - | |
 | **CT-017** | Biblioteca e Dicas | Busca por nome de praga ou doença existente na biblioteca | Positivo | ⏳ Not Run | - | |
 | **CT-018** | Biblioteca e Dicas | Busca por termo inexistente ou caracteres especiais | Negativo | ⏳ Not Run | - | |
