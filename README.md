@@ -8,30 +8,33 @@ Escolher um aplicativo real do setor do agronegócio disponível nas lojas de ap
 ---
 
 ## 📱 Aplicativo Analisado
-* **Nome:** Plantix - seu médico agrícola (PEAT GmbH)
-* **Site Institucional:** [Plantix Brasil](https://plantix.net/pt/)
-* **Loja de Aplicativos:** [Google Play Store](https://play.google.com/store/apps/details?id=com.peat.GartenBank&hl=pt_BR)
+- **Nome:** Plantix - seu médico agrícola (PEAT GmbH)
+- **Site Institucional:** [Plantix Brasil](https://plantix.net/pt/)
+- **Loja de Aplicativos:** [Google Play Store](https://play.google.com/store/apps/details?id=com.peat.GartenBank&hl=pt_BR)
 
 ### Funcionalidades Mapeadas
-1. **Onboarding e Perfil do Produtor:** Configuração inicial, seleção de culturas de interesse e localização da propriedade.
-2. **Diagnóstico por Foto:** Identificação de doenças, pragas e deficiências nutricionais via câmera ou galeria.
-3. **Calculadora de Fertilizantes:** Cálculo de adubação (NPK) baseado na cultura selecionada e na área do lote.
-4. **Biblioteca de Doenças e Dicas de Cultivo:** Pesquisa de sintomas, tratamentos químicos/biológicos e manejo preventivo.
-5. **Previsão do Tempo e Alertas:** Consulta meteorológica agrícola e alertas fitossanitários regionais.
-6. **Comunidade:** Criação de postagens, comentários e interação com especialistas agrícolas.
+1. **Onboarding e Perfil:** Configuração inicial, seleção de culturas de interesse, edição de perfil e permissões de localização.
+2. **Diagnóstico por Foto:** Identificação de doenças, pragas e deficiências nutricionais via câmera ou galeria, além da visualização de recomendações de tratamento.
+3. **Calculadora de Fertilizantes:** Cálculo de adubação (NPK) baseado na cultura selecionada, tamanho da área, limites numéricos e conversão de unidades.
+4. **Biblioteca e Dicas:** Pesquisa de pragas e doenças, filtros por fase de desenvolvimento e consulta de dicas de cultivo ao longo do ciclo agrícola.
+5. **Clima e Alertas:** Consulta meteorológica agrícola por localização, verificação de condições para pulverização e validação de busca de cidade.
+6. **Comunidade:** Visualização de postagens e respostas de especialistas, criação de perguntas com foto e validação de campos obrigatórios.
+7. **Offline e Desempenho:** Abertura do aplicativo e acesso ao histórico em Modo Avião, tratamento de ausência de rede, restabelecimento de conexão e tempo de resposta em rede móvel.
 
 ---
 
 ## 🛠️ Técnicas e Tipos de Teste Aplicados
-* **Partição de Equivalência:** Validação de formatos de imagem suportados (`.jpg`, `.png` vs. `.pdf`, `.mp4`), campos de texto e buscas válidas/inválidas.
-* **Análise de Valor Limite:** Valores mínimos, máximos, zero e negativos no campo numérico de tamanho de área da Calculadora de Fertilizantes.
-* **Tabela de Decisão e Regras de Negócio:** Combinação de culturas, unidades de medida (hectares, alqueires, acres) e permissões de acesso à câmera/GPS.
-* **Transição de Estados:** Comportamento do aplicativo ao alternar entre modo Online e Offline (Modo Avião) durante consultas e cadastros.
-* **Testes Não Funcionais:** Usabilidade, Compatibilidade, Confiabilidade, Segurança e Desempenho.
+- **Partição de Equivalência:** Validação de formatos de imagem suportados (`.jpg`, `.png` vs. `.pdf`, `.mp4`), campos de texto, seleções válidas/inválidas e buscas.
+- **Análise de Valor Limite:** Valores decimais no limite mínimo (`0,1 ha`), zero (`0`), valores negativos e campos em branco na Calculadora de Fertilizantes.
+- **Tabela de Decisão e Regras de Negócio:** Combinação de culturas, unidades de medida (hectares vs. acres), estágios de desenvolvimento e condições climáticas para pulverização.
+- **Transição de Estados:** Comportamento do aplicativo ao alternar entre modo Online e Offline (Modo Avião) e ao restabelecer a conexão.
+- **Testes Não Funcionais:** Usabilidade, Compatibilidade, Confiabilidade, Segurança e Desempenho.
 
 ---
 
 ## 📂 Estrutura do Repositório
-* `README.md`: Documentação do desafio, levantamento funcional e técnicas aplicadas.
-* `cenarios-de-teste.csv`: Planilha estruturada com os 30 cenários de teste executáveis no aplicativo móvel.
-
+- `README.md`: Documentação do desafio, levantamento funcional, técnicas aplicadas e visão geral dos artefatos de teste.
+- `cenarios-de-teste.csv`: Arquivo tabular com os **30 cenários de teste executáveis** (18 positivos e 12 negativos) em **8 colunas** (`ID`, `Modulo`, `Cenario`, `Tipo`, `Tecnica_ou_Tipo_Teste`, `Pre_Condicao`, `Passos` e `Resultado_Esperado`), formatado com vírgulas e aspas para renderizar como tabela no GitHub e facilitar importações.
+- `cenarios-de-teste-plantix.xlsx`: Planilha estruturada para execução e acompanhamento de QA, contendo:
+  - **`Cenarios_de_Teste`**: os 30 cenários com passos quebrados por linha dentro da célula, cabeçalho congelado, filtros ativos e colunas adicionais `Status_Execucao` (com lista suspensa e formatação condicional) e `Observacoes`.
+  - **`Resumo_Dashboard`**: indicadores dinâmicos de cobertura, distribuição por módulo, acompanhamento de status de execução e gráfico comparativo de cenários positivos vs. negativos.
