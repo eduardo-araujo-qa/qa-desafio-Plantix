@@ -1,6 +1,6 @@
 # 🌱 Desafio QA: Cenários de Teste — Plantix
 
-Repositório criado como entrega prática do **Módulo 2 · Aula 10 (Conclusão e Exercício)** do workshop **Base de Testes de Software** da [4ALL Tests]([[https://aprendendotestar.com.br](https://www.aprendendotestar.com.br/ia/aulas?aula=m2-a10)](https://www.aprendendotestar.com.br/ia/aulas?aula=m2-a10)).
+Repositório criado como entrega prática do **Módulo 2 · Aula 10 (Conclusão e Exercício)** do workshop **Base de Testes de Software** da [4ALL Tests]([https://aprendendotestar.com.br](https://www.aprendendotestar.com.br/ia/aulas?aula=m2-a10)](https://www.aprendendotestar.com.br/ia/aulas?aula=m2-a10)).
 
 ## 📋 Objetivo do Desafio
 Escolher um aplicativo real do setor do agronegócio disponível nas lojas de aplicativos, mapear suas funcionalidades principais a partir do site institucional e elaborar no mínimo **30 cenários de teste** (positivos e negativos), aplicando técnicas e tipos de testes de software.
