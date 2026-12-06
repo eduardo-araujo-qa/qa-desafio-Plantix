@@ -1,6 +1,3 @@
-# qa-desafio-Plantix
-Desafio QA: Cenários de Teste — Plantix
-
 # 🌱 Desafio QA: Cenários de Teste — Plantix
 
 Repositório criado como entrega prática do **Módulo 2 · Aula 10 (Conclusão e Exercício)** do workshop **Base de Testes de Software** da [4ALL Tests](https://aprendendotestar.com.br).
