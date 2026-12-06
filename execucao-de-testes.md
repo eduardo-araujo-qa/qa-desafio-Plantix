@@ -48,8 +48,8 @@ Registro prático da execução dos 30 cenários de teste elaborados para o apli
 | **CT-013** | Calculadora Fertilizantes | Tentativa de calcular informando área igual a zero (`0`) | Negativo | ✅ Pass | - | |
 | **CT-014** | Calculadora Fertilizantes | Tentativa de inserir valor negativo ou letras no campo área | Negativo | ✅ Pass | - | |
 | **CT-015** | Calculadora Fertilizantes | Conversão de unidade de medida de área (Hectare vs Acre) | Positivo | ✅ Pass | - | |
-| **CT-016** | Calculadora Fertilizantes | Tentativa de calcular sem preencher o campo tamanho da área | Negativo | ⏳ Not Run | - | |
-| **CT-017** | Biblioteca e Dicas | Busca por nome de praga ou doença existente na biblioteca | Positivo | ⏳ Not Run | - | |
+| **CT-016** | Calculadora Fertilizantes | Tentativa de calcular sem preencher o campo tamanho da área | Negativo | ✅ Pass Run | - | |
+| **CT-017** | Biblioteca e Dicas | Busca por nome de praga ou doença existente na biblioteca | Positivo | ✅ Pass | - | |
 | **CT-018** | Biblioteca e Dicas | Busca por termo inexistente ou caracteres especiais | Negativo | ⏳ Not Run | - | |
 | **CT-019** | Biblioteca e Dicas | Filtro de doenças por fase de desenvolvimento da cultura | Positivo | ⏳ Not Run | - | |
 | **CT-020** | Biblioteca e Dicas | Consulta de dicas de cultivo ao longo do ciclo agrícola | Positivo | ⏳ Not Run | - | |
