@@ -33,7 +33,7 @@ Registro prático da execução dos 30 cenários de teste elaborados para o apli
 
 | ID | Módulo | Cenário de Teste | Tipo | Status | ID do Bug | Observações / Evidências |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
-| **CT-001** | Onboarding e Perfil | Configuração inicial com seleção de culturas válidas | Positivo | ⏳ Not Run | - | |
+| **CT-001** | Onboarding e Perfil | Configuração inicial com seleção de culturas válidas | Positivo | ✅ **Pass | - | |
 | **CT-002** | Onboarding e Perfil | Tentativa de avançar onboarding sem selecionar culturas | Negativo | ⏳ Not Run | - | |
 | **CT-003** | Onboarding e Perfil | Edição das culturas selecionadas no perfil do usuário | Positivo | ⏳ Not Run | - | |
 | **CT-004** | Onboarding e Perfil | Negação de permissão de localização na configuração | Negativo | ⏳ Not Run | - | |
