@@ -1,4 +1,4 @@
-# CT-003 — Edicao das culturas selecionadas no perfil do usuario
+# CT-003o — Edicao das culturas selecionadas no perfil do usuario
 
 ## 1. Identificação
 
