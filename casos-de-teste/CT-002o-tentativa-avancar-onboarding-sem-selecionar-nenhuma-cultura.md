@@ -1,4 +1,4 @@
-# CT-002 — Tentativa de avancar onboarding sem selecionar nenhuma cultura
+# CT-002o — Tentativa de avancar onboarding sem selecionar nenhuma cultura
 
 ## 1. Identificação
 
