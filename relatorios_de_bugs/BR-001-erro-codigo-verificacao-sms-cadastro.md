@@ -1,7 +1,7 @@
 # BR-001: Falha intermitente e não recebimento de código SMS no cadastro
 
 ## 1. Identificação do defeito
-* **ID:** BUG-001
+* **ID:** BR-001
 * **Título:** Erro inesperado seguido de falso positivo no envio de código SMS (código não recebido após > 30 min)
 * **Módulo:** Autenticação / Cadastro de Usuário
 - **Caso de teste relacionado:** CT-031
