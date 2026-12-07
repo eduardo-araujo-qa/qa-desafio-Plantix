@@ -64,6 +64,6 @@ O caso de teste foi reprovado durante a execução prática no aplicativo **Plan
 **Histórico de execução:**
 
 - Execução inicial: FAIL
-- Bug relacionado: BUG-031
+- Bug relacionado: BUG-001
 - Reteste após correção: Pendente
 - Resultado final: REPROVADO (FAIL)
