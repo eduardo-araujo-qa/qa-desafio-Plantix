@@ -1,8 +1,8 @@
-# CT-001 — Cadastro de novo usuário via número de telefone (SMS)
+# CT-031 — Cadastro de novo usuário via número de telefone (SMS)
 
 ## 1. Identificação
 
-- **ID:** CT-001
+- **ID:** CT-031
 - **Título:** Cadastro de novo usuário via número de telefone (SMS)
 - **Módulo:** Autenticação e Cadastro
 - **Tipo de teste:** Funcional (Positivo) / Partição de Equivalência
@@ -64,6 +64,6 @@ O caso de teste foi reprovado durante a execução prática no aplicativo **Plan
 **Histórico de execução:**
 
 - Execução inicial: FAIL
-- Bug relacionado: BUG-001
+- Bug relacionado: BUG-031
 - Reteste após correção: Pendente
 - Resultado final: REPROVADO (FAIL)
