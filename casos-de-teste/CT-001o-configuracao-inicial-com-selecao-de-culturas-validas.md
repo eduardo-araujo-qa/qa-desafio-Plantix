@@ -1,4 +1,4 @@
-# CT-001 — Configuracao inicial com selecao de culturas validas
+# CT-001o — Configuracao inicial com selecao de culturas validas
 
 ## 1. Identificação
 
