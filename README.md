@@ -3,7 +3,7 @@
 Repositório criado como entrega prática do **Módulo 2 · Aula 10 (Conclusão e Exercício)** do workshop **Base de Testes de Software** da [4ALL Tests](https://aprendendotestar.com.br/ia/aulas?aula=m2-a10).
 
 ## 📋 Objetivo do Desafio
-Escolher um aplicativo real do setor do agronegócio disponível nas lojas de aplicativos, mapear suas funcionalidades principais a partir do site institucional e elaborar no mínimo **30 cenários de teste** (positivos e negativos), aplicando técnicas e tipos de testes de software.
+Escolher um aplicativo real do setor do agronegócio disponível nas lojas de aplicativos, mapear suas funcionalidades principais a partir do site institucional e elaborar no mínimo **31 cenários de teste** (positivos e negativos), aplicando técnicas e tipos de testes de software.
 
 ---
 
@@ -34,7 +34,7 @@ Escolher um aplicativo real do setor do agronegócio disponível nas lojas de ap
 
 ## 📂 Estrutura do Repositório
 - `README.md`: Documentação do desafio, levantamento funcional, técnicas aplicadas e visão geral dos artefatos de teste.
-- `cenarios-de-teste.csv`: Arquivo tabular com os **30 cenários de teste executáveis** (18 positivos e 12 negativos) em **8 colunas** (`ID`, `Modulo`, `Cenario`, `Tipo`, `Tecnica_ou_Tipo_Teste`, `Pre_Condicao`, `Passos` e `Resultado_Esperado`), formatado com vírgulas e aspas para renderizar como tabela no GitHub e facilitar importações.
+- `cenarios-de-teste.csv`: Arquivo tabular com os **31 cenários de teste executáveis** (18 positivos e 12 negativos) em **8 colunas** (`ID`, `Modulo`, `Cenario`, `Tipo`, `Tecnica_ou_Tipo_Teste`, `Pre_Condicao`, `Passos` e `Resultado_Esperado`), formatado com vírgulas e aspas para renderizar como tabela no GitHub e facilitar importações.
 - `cenarios-de-teste-plantix.xlsx`: Planilha estruturada para execução e acompanhamento de QA, contendo:
-  - **`Cenarios_de_Teste`**: os 30 cenários com passos quebrados por linha dentro da célula, cabeçalho congelado, filtros ativos e colunas adicionais `Status_Execucao` (com lista suspensa e formatação condicional) e `Observacoes`.
+  - **`Cenarios_de_Teste`**: os 31 cenários com passos quebrados por linha dentro da célula, cabeçalho congelado, filtros ativos e colunas adicionais `Status_Execucao` (com lista suspensa e formatação condicional) e `Observacoes`.
   - **`Resumo_Dashboard`**: indicadores dinâmicos de cobertura, distribuição por módulo, acompanhamento de status de execução e gráfico comparativo de cenários positivos vs. negativos.
