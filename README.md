@@ -38,6 +38,16 @@ Durante o teste de cadastro por telefone (CT-031), foi identificado um defeito r
 
 ---
 
+## Corte Atual da Execução
+
+| Status | Quantidade | Percentual |
+| :--- | :---: | :---: |
+| ✅ **Pass (Passou)** | `30` | `96,8%` |
+| ❌ **Fail (Falhou)** | `1` | `3,2%` |
+| ⚠️ **Blocked (Bloqueado)** | `0` | `0%` |
+| ⏳ **Not Run (Não Executado)** | `30` | `0%` |
+| **Total de Cenários** | **31** | **100%** |
+
 ## 📂 Estrutura do Repositório
 - `README.md`: Documentação do desafio, levantamento funcional, técnicas aplicadas e visão geral dos artefatos de teste.
 - `cenarios-de-teste.csv`: Arquivo tabular com os **31 cenários de teste executáveis** (18 positivos e 12 negativos) em **8 colunas** (`ID`, `Modulo`, `Cenario`, `Tipo`, `Tecnica_ou_Tipo_Teste`, `Pre_Condicao`, `Passos` e `Resultado_Esperado`), formatado com vírgulas e aspas para renderizar como tabela no GitHub e facilitar importações.
