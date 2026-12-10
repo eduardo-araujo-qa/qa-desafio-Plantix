@@ -1,9 +1,15 @@
 # 🌱 Desafio QA: Cenários de Teste — Plantix
 
 Repositório criado como entrega prática do **Módulo 2 · Aula 10 (Conclusão e Exercício)** do workshop **Base de Testes de Software** da [4ALL Tests](https://aprendendotestar.com.br/ia/aulas?aula=m2-a10).
+Com levantamento funcional, 31 cenários de teste (19 positivos e 12 negativos) e execução real em Android.
+
 
 ## 📋 Objetivo do Desafio
 Escolher um aplicativo real do setor do agronegócio disponível nas lojas de aplicativos, mapear suas funcionalidades principais a partir do site institucional e elaborar no mínimo **31 cenários de teste** (positivos e negativos), aplicando técnicas e tipos de testes de software.
+
+## Destaque da Execução
+
+Durante o teste de cadastro por telefone (CT-031), foi identificado um defeito real (BUG-001): o app exibiu "Ocorreu um erro inesperado. Tente novamente!" nas primeiras tentativas e, depois, confirmou o envio do código sem entregar o SMS após mais de 30 minutos.
 
 ---
 
