@@ -1,6 +1,6 @@
 # 📊 Relatório de Execução de Testes (Test Execution Report) — Plantix
 
-Registro prático da execução dos 30 cenários de teste elaborados para o aplicativo **Plantix - seu médico agrícola**, como parte do estudo prático de Quality Assurance (4ALL Tests).
+Registro prático da execução dos 31 cenários de teste elaborados para o aplicativo **Plantix - seu médico agrícola**, como parte do estudo prático de Quality Assurance (4ALL Tests).
 
 ---
 
