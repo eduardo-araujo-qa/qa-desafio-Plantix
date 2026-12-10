@@ -6,11 +6,11 @@ Registro prático da execução dos 31 cenários de teste elaborados para o apli
 
 ## 💻 Ambiente de Execução
 * **Aplicativo:** Plantix - seu médico agrícola
-* **Versão do App:** `X.XX.X` *(Preencher com a versão instalada na Play Store/App Store)*
-* **Dispositivo:** `Ex.: Samsung Galaxy S24 Ultra`
-* **Sistema Operacional:** `Ex.: Android 15`
+* **Versão do App:** `5.9.0`
+* **Dispositivo:** `Redmi Note 10 Pro Max`
+* **Sistema Operacional:** `Android 13 TQK1.221013.002`
 * **Tipo de Conexão:** Wi-Fi / Dados Móveis 4G / Modo Avião (Offline)
-* **Data da Execução:** `DD/MM/2026`
+* **Data da Execução:** `07/12/2026`
 * **Testador (QA):** Eduardo Araújo
 
 ---
@@ -19,13 +19,11 @@ Registro prático da execução dos 31 cenários de teste elaborados para o apli
 
 | Status | Quantidade | Percentual |
 | :--- | :---: | :---: |
-| ✅ **Pass (Passou)** | `0` | `0%` |
-| ❌ **Fail (Falhou)** | `0` | `0%` |
+| ✅ **Pass (Passou)** | `30` | `96,8%` |
+| ❌ **Fail (Falhou)** | `1` | `3,2%` |
 | ⚠️ **Blocked (Bloqueado)** | `0` | `0%` |
-| ⏳ **Not Run (Não Executado)** | `30` | `100%` |
-| **Total de Cenários** | **30** | **100%** |
-
-*(Dica: Atualize os números acima após finalizar os testes no aparelho)*
+| ⏳ **Not Run (Não Executado)** | `30` | `0%` |
+| **Total de Cenários** | **31** | **100%** |
 
 ---
 
