@@ -8,7 +8,7 @@
 - **Tipo de teste:** Funcional (Positivo) / Partição de Equivalência
 - **Abordagem:** Teste manual
 - **Origem:** Desafio prático de QA — Workshop Base de Testes de Software (4ALL Tests)
-- **Status final:** REPROVADO (FAIL — Aguardando correção do BUG-001)
+- **Status final:** REPROVADO (FAIL — Aguardando correção do BR-001)
 
 ## 2. Objetivo
 
@@ -53,7 +53,7 @@ O comportamento apresentado não correspondeu ao resultado esperado, pois houve 
 
 **Resultado obtido no reteste:**
 
-*Pendente — Aguardando correção da equipe de desenvolvimento referente ao `BUG-001`.*
+*Pendente — Aguardando correção da equipe de desenvolvimento referente ao `BR-001`.*
 
 **Status do reteste: PENDENTE (NOT RUN)**
 
@@ -64,6 +64,6 @@ O caso de teste foi reprovado durante a execução prática no aplicativo **Plan
 **Histórico de execução:**
 
 - Execução inicial: FAIL
-- Bug relacionado: BUG-001
+- BUG relacionado: BR-001
 - Reteste após correção: Pendente
 - Resultado final: REPROVADO (FAIL)
