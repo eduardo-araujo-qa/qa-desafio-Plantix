@@ -39,7 +39,7 @@ Registro prático da execução dos 31 cenários de teste elaborados para o apli
 | **CT-006** | Diagnóstico por Foto | Importação de imagem válida da galeria (`.jpg` ou `.png`) | Positivo | ✅ Pass | - | |
 | **CT-007** | Diagnóstico por Foto | Tentativa de enviar arquivo com formato não suportado | Negativo | ✅ Pass | - | |
 | **CT-008** | Diagnóstico por Foto | Envio de foto totalmente escura, desfocada ou sem planta | Negativo | ✅ Pass | - | |
-| **CT-009** | Diagnóstico por Foto | Tentativa de usar câmera com permissão negada no sistema | Negativo | ✅ Pass | - | |
+| **CT-009** | Diagnóstico por Foto | Tentativa de usar câmera com permissão negada no sistema | Negativo | ✅ Pass | - | Comportamento nativo do Android validado: "Apenas esta vez" mantém a sessão ativa até o fechamento do app; negação validada após encerrar a sessão. |
 | **CT-010** | Diagnóstico por Foto | Visualização de recomendações de tratamento pós-diagnóstico | Positivo | ✅ Pass | - | |
 | **CT-011** | Calculadora Fertilizantes | Cálculo de NPK preenchendo cultura e área válida | Positivo | ✅ Pass | - | |
 | **CT-012** | Calculadora Fertilizantes | Cálculo com valor decimal válido no limite mínimo (`0,1 ha`) | Positivo | ✅ Pass | - | |
