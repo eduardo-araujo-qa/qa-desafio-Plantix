@@ -61,7 +61,7 @@ Registro prático da execução dos 31 cenários de teste elaborados para o apli
 | **CT-028** | Offline e Desempenho | Tentativa de realizar novo diagnóstico por foto sem internet | Negativo | ✅ Pass | - | |
 | **CT-029** | Offline e Desempenho | Restabelecimento de conexão após tentativa de uso offline | Positivo | ✅ Pass | - | |
 | **CT-030** | Offline e Desempenho | Tempo de resposta da análise de imagem em rede 4G | Positivo | ✅ Pass | - | |
-| **CT-031** | Autenticação e Cadastro | Cadastro de novo usuário via número de telefone (SMS) | Positivo | ❌ Fail | `BUG-001` | Exibe erro inesperado inicialmente; após nova tentativa exibe confirmação de envio, mas o SMS não chega após > 30 min. |
+| **CT-031** | Autenticação e Cadastro | Cadastro de novo usuário via número de telefone (SMS) | Positivo | ❌ Fail | `BR-001` | Exibe erro inesperado inicialmente; após nova tentativa exibe confirmação de envio, mas o SMS não chega após > 30 min. |
 
 ---
 
