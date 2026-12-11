@@ -22,7 +22,7 @@ Registro prático da execução dos 31 cenários de teste elaborados para o apli
 | ✅ **Pass (Passou)** | `30` | `96,8%` |
 | ❌ **Fail (Falhou)** | `1` | `3,2%` |
 | ⚠️ **Blocked (Bloqueado)** | `0` | `0%` |
-| ⏳ **Not Run (Não Executado)** | `30` | `0%` |
+| ⏳ **Not Run (Não Executado)** | `0` | `0%` |
 | **Total de Cenários** | **31** | **100%** |
 
 ---
