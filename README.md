@@ -55,6 +55,7 @@ Durante o teste de cadastro por telefone (CT-031), foi identificado um defeito r
 - `Cenarios_de_Teste`: os 31 cenários com passos quebrados por linha dentro da célula, cabeçalho congelado, filtros ativos e colunas adicionais `Status_Execucao` (com lista suspensa e formatação condicional) e `Observacoes`.
 - `Resumo_Dashboard`: indicadores dinâmicos de cobertura, distribuição por módulo, acompanhamento de status de execução e gráfico comparativo de cenários positivos vs. negativos.
 - `execucao-de-testes.md`: Acompanhamento tabular da rodada com status, vínculo de defeitos e observações de campo.
+- `CT-009.md`: Registro de triagem sobre permissão de câmera no Android (PASS, sem abertura de bug).
 - `CT-031.md`: Especificação detalhada do cadastro por telefone (FAIL), com espaço pronto para reteste.
 - `bug-report-001.md`: Relato reproduzível do BUG-001, incluindo testes de isolamento e notas de UI/UX.
 - `evidencias/`: Capturas anonimizadas da execução (bug001_01_erro_inesperado.png e bug001_02_confirmacao_envio_sem_sms.png).
