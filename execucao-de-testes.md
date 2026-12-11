@@ -35,7 +35,7 @@ Registro prático da execução dos 31 cenários de teste elaborados para o apli
 | **CT-002** | Onboarding e Perfil | Tentativa de avançar onboarding sem selecionar culturas | Negativo | ✅ Pass | - | O botão "Próximo" permance desabilitado.|
 | **CT-003** | Onboarding e Perfil | Edição das culturas selecionadas no perfil do usuário | Positivo | ✅ Pass | - | |
 | **CT-004** | Onboarding e Perfil | Negação de permissão de localização na configuração | Negativo | ✅ Pass | - | |
-| **CT-005** | Diagnóstico por Foto | Diagnóstico via câmera com foto nítida de folha afetada | Positivo | ✅ Pass | - | |
+| **CT-005** | Diagnóstico por Foto | Diagnóstico via câmera com foto nítida de folha afetada | Positivo | ✅ Pass | - | Permissão concedida com "Apenas esta vez"; análise concluída com sucesso. |
 | **CT-006** | Diagnóstico por Foto | Importação de imagem válida da galeria (`.jpg` ou `.png`) | Positivo | ✅ Pass | - | |
 | **CT-007** | Diagnóstico por Foto | Tentativa de enviar arquivo com formato não suportado | Negativo | ✅ Pass | - | |
 | **CT-008** | Diagnóstico por Foto | Envio de foto totalmente escura, desfocada ou sem planta | Negativo | ✅ Pass | - | |
