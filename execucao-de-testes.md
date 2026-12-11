@@ -48,19 +48,19 @@ Registro prático da execução dos 31 cenários de teste elaborados para o apli
 | **CT-015** | Calculadora Fertilizantes | Conversão de unidade de medida de área (Hectare vs Acre) | Positivo | ✅ Pass | - | |
 | **CT-016** | Calculadora Fertilizantes | Tentativa de calcular sem preencher o campo tamanho da área | Negativo | ✅ Pass Run | - | |
 | **CT-017** | Biblioteca e Dicas | Busca por nome de praga ou doença existente na biblioteca | Positivo | ✅ Pass | - | |
-| **CT-018** | Biblioteca e Dicas | Busca por termo inexistente ou caracteres especiais | Negativo | ⏳ Not Run | - | |
-| **CT-019** | Biblioteca e Dicas | Filtro de doenças por fase de desenvolvimento da cultura | Positivo | ⏳ Not Run | - | |
-| **CT-020** | Biblioteca e Dicas | Consulta de dicas de cultivo ao longo do ciclo agrícola | Positivo | ⏳ Not Run | - | |
-| **CT-021** | Clima e Alertas | Consulta de previsão do tempo agrícola por localização | Positivo | ⏳ Not Run | - | |
-| **CT-022** | Clima e Alertas | Verificação de recomendação de pulverização baseada no clima | Positivo | ⏳ Not Run | - | |
-| **CT-023** | Clima e Alertas | Busca de cidade inexistente ao alterar localização manual | Negativo | ⏳ Not Run | - | |
-| **CT-024** | Comunidade | Visualização de postagens e respostas de especialistas | Positivo | ⏳ Not Run | - | |
-| **CT-025** | Comunidade | Criação de nova postagem com pergunta e foto na comunidade | Positivo | ⏳ Not Run | - | |
-| **CT-026** | Comunidade | Tentativa de publicar na comunidade sem preencher descrição | Negativo | ⏳ Not Run | - | |
-| **CT-027** | Offline e Desempenho | Abertura do app e consulta de histórico em Modo Offline | Positivo | ⏳ Not Run | - | |
-| **CT-028** | Offline e Desempenho | Tentativa de realizar novo diagnóstico por foto sem internet | Negativo | ⏳ Not Run | - | |
-| **CT-029** | Offline e Desempenho | Restabelecimento de conexão após tentativa de uso offline | Positivo | ⏳ Not Run | - | |
-| **CT-030** | Offline e Desempenho | Tempo de resposta da análise de imagem em rede 4G | Positivo | ⏳ Not Run | - | |
+| **CT-018** | Biblioteca e Dicas | Busca por termo inexistente ou caracteres especiais | Negativo | ✅ Pass | - | |
+| **CT-019** | Biblioteca e Dicas | Filtro de doenças por fase de desenvolvimento da cultura | Positivo | ✅ Pass | - | |
+| **CT-020** | Biblioteca e Dicas | Consulta de dicas de cultivo ao longo do ciclo agrícola | Positivo | ✅ Passn | - | |
+| **CT-021** | Clima e Alertas | Consulta de previsão do tempo agrícola por localização | Positivo | ✅ Pass | - | |
+| **CT-022** | Clima e Alertas | Verificação de recomendação de pulverização baseada no clima | Positivo | ✅ Pass | - | |
+| **CT-023** | Clima e Alertas | Busca de cidade inexistente ao alterar localização manual | Negativo | ✅ Pass | - | |
+| **CT-024** | Comunidade | Visualização de postagens e respostas de especialistas | Positivo | ✅ Pass | - | |
+| **CT-025** | Comunidade | Criação de nova postagem com pergunta e foto na comunidade | Positivo | ✅ Pass | - | |
+| **CT-026** | Comunidade | Tentativa de publicar na comunidade sem preencher descrição | Negativo | ✅ Pass | - | |
+| **CT-027** | Offline e Desempenho | Abertura do app e consulta de histórico em Modo Offline | Positivo | ✅ Pass | - | |
+| **CT-028** | Offline e Desempenho | Tentativa de realizar novo diagnóstico por foto sem internet | Negativo | ✅ Pass | - | |
+| **CT-029** | Offline e Desempenho | Restabelecimento de conexão após tentativa de uso offline | Positivo | ✅ Pass | - | |
+| **CT-030** | Offline e Desempenho | Tempo de resposta da análise de imagem em rede 4G | Positivo | ✅ Pass | - | |
 | **CT-031** | Autenticação e Cadastro | Cadastro de novo usuário via número de telefone (SMS) | Positivo | ❌ Fail | `BUG-001` | Exibe erro inesperado inicialmente; após nova tentativa exibe confirmação de envio, mas o SMS não chega após > 30 min. |
 
 ---
