@@ -62,5 +62,5 @@ O sistema deve processar a requisição de forma consistente na primeira tentati
 ---
 
 ## 📎 Evidências
-* `evidencias/bug001_01_erro_inesperado.png` *(Print do Snackbar "Ocorreu um erro inesperado. Tente novamente!")*
-* `evidencias/bug001_02_confirmacao_envio_sem_sms.png` *(Print da mensagem "Seu código de verificação foi enviado para...")*
+* `evidencias/bug001_01_erro_inesperado.jpeg` *(Print do Snackbar "Ocorreu um erro inesperado. Tente novamente!")*
+* `evidencias/bug001_02_confirmacao_envio_sem_sms.jpeg` *(Print da mensagem "Seu código de verificação foi enviado para...")*
