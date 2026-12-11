@@ -32,7 +32,7 @@ Registro prático da execução dos 31 cenários de teste elaborados para o apli
 | ID | Módulo | Cenário de Teste | Tipo | Status | ID do Bug | Observações / Evidências |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | **CT-001** | Onboarding e Perfil | Configuração inicial com seleção de culturas válidas | Positivo | ✅ Pass | - | |
-| **CT-002** | Onboarding e Perfil | Tentativa de avançar onboarding sem selecionar culturas | Negativo | ✅ Pass | - | O botão "Próximo" permance desabilitado.|
+| **CT-002** | Onboarding e Perfil | Tentativa de avançar onboarding sem selecionar culturas | Negativo | ✅ Pass | - | O botão "Próximo" permanece desabilitado.|
 | **CT-003** | Onboarding e Perfil | Edição das culturas selecionadas no perfil do usuário | Positivo | ✅ Pass | - | |
 | **CT-004** | Onboarding e Perfil | Negação de permissão de localização na configuração | Negativo | ✅ Pass | - | |
 | **CT-005** | Diagnóstico por Foto | Diagnóstico via câmera com foto nítida de folha afetada | Positivo | ✅ Pass | - | Permissão concedida com "Apenas esta vez"; análise concluída com sucesso. |
