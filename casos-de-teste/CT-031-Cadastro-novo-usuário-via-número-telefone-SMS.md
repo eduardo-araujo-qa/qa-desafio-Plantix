@@ -64,6 +64,6 @@ O caso de teste foi reprovado durante a execução prática no aplicativo **Plan
 **Histórico de execução:**
 
 - Execução inicial: FAIL
-- BUG relacionado: BR-001
+- Defeito relacionado: BR-001
 - Reteste após correção: Pendente
 - Resultado final: REPROVADO (FAIL)
