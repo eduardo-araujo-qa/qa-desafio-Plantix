@@ -45,7 +45,7 @@ Durante o teste de cadastro por telefone (CT-031), foi identificado um defeito r
 | ✅ **Pass (Passou)** | `30` | `96,8%` |
 | ❌ **Fail (Falhou)** | `1` | `3,2%` |
 | ⚠️ **Blocked (Bloqueado)** | `0` | `0%` |
-| ⏳ **Not Run (Não Executado)** | `30` | `0%` |
+| ⏳ **Not Run (Não Executado)** | `0` | `0%` |
 | **Total de Cenários** | **31** | **100%** |
 
 ## 📂 Estrutura do Repositório
