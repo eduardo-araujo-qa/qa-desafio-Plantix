@@ -9,7 +9,7 @@ Escolher um aplicativo real do setor do agronegócio disponível nas lojas de ap
 
 ## Destaque da Execução
 
-Durante o teste de cadastro por telefone (CT-031), foi identificado um defeito real (BUG-001): o app exibiu "Ocorreu um erro inesperado. Tente novamente!" nas primeiras tentativas e, depois, confirmou o envio do código sem entregar o SMS após mais de 30 minutos.
+Durante o teste de cadastro por telefone (CT-031), foi identificado um defeito real (BR-001): o app exibiu "Ocorreu um erro inesperado. Tente novamente!" nas primeiras tentativas e, depois, confirmou o envio do código sem entregar o SMS após mais de 30 minutos.
 
 ---
 
@@ -57,5 +57,5 @@ Durante o teste de cadastro por telefone (CT-031), foi identificado um defeito r
 - `execucao-de-testes.md`: Acompanhamento tabular da rodada com status, vínculo de defeitos e observações de campo.
 - `CT-009.md`: Registro de triagem sobre permissão de câmera no Android (PASS, sem abertura de bug).
 - `CT-031.md`: Especificação detalhada do cadastro por telefone (FAIL), com espaço pronto para reteste.
-- `bug-report-001.md`: Relato reproduzível do BUG-001, incluindo testes de isolamento e notas de UI/UX.
-- `evidencias/`: Capturas anonimizadas da execução (bug001_01_erro_inesperado.png e bug001_02_confirmacao_envio_sem_sms.png).
+- `BR-001-erro-codigo-verificacao-sms-cadastro.md`: Relato reproduzível do BUG-001, incluindo testes de isolamento e notas de UI/UX.
+- `evidencias/`: Capturas anonimizadas da execução (bug001_01_erro_inesperado.jpg e bug001_02_confirmacao_envio_sem_sms.jpg).
