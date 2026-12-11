@@ -50,7 +50,7 @@ Registro prático da execução dos 31 cenários de teste elaborados para o apli
 | **CT-017** | Biblioteca e Dicas | Busca por nome de praga ou doença existente na biblioteca | Positivo | ✅ Pass | - | |
 | **CT-018** | Biblioteca e Dicas | Busca por termo inexistente ou caracteres especiais | Negativo | ✅ Pass | - | |
 | **CT-019** | Biblioteca e Dicas | Filtro de doenças por fase de desenvolvimento da cultura | Positivo | ✅ Pass | - | |
-| **CT-020** | Biblioteca e Dicas | Consulta de dicas de cultivo ao longo do ciclo agrícola | Positivo | ✅ Passn | - | |
+| **CT-020** | Biblioteca e Dicas | Consulta de dicas de cultivo ao longo do ciclo agrícola | Positivo | ✅ Pass | - | |
 | **CT-021** | Clima e Alertas | Consulta de previsão do tempo agrícola por localização | Positivo | ✅ Pass | - | |
 | **CT-022** | Clima e Alertas | Verificação de recomendação de pulverização baseada no clima | Positivo | ✅ Pass | - | |
 | **CT-023** | Clima e Alertas | Busca de cidade inexistente ao alterar localização manual | Negativo | ✅ Pass | - | |
